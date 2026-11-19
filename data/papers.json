@@ -3732,5 +3732,44 @@
       "arxiv-primary"
     ],
     "lastVerified": "2026-10-31"
+  },
+  {
+    "id": "arxiv-2611-22962",
+    "arxivId": "2611.22962",
+    "title": "Hierarchical Diffusion Transformer for End-to-End Image Generation",
+    "authors": [
+      "Xiaoyu Wu",
+      "Yifei Wang",
+      "Weihang Guo",
+      "Chen Wei",
+      "Lydia E Kavraki",
+      "Niloofar Mireshghallah",
+      "Zhiwei Steven Wu"
+    ],
+    "year": 2026,
+    "published": "2026-11-17",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2611.22962",
+    "projectUrl": "https://nicholas0228.github.io/HiT-webpage/",
+    "codeUrl": "https://github.com/Nicholas0228/HiT-Released",
+    "category": "architectures",
+    "tags": [
+      "HiT",
+      "pixel-space diffusion 像素空间扩散",
+      "hierarchical Transformer 层级架构",
+      "dynamic token grouping 动态分组",
+      "end-to-end representation learning",
+      "compression budget 计算压缩",
+      "text-to-image 文生图",
+      "H-Net"
+    ],
+    "tier": "frontier",
+    "essentialOrder": null,
+    "whyReadZh": "在像素空间扩散模型内部学习层级表示，通过分组、压缩计算与解组恢复图像特征，并以批次级压缩预算允许分组随图像内容和扩散时刻变化。适合与 DiT、JiT 和 H-Net 对照，理解无需独立预训练视觉编码器时，视觉层级与自适应计算如何影响生成质量和训练效率；文生图扩展还展示了无区域标注的图文语义关联。",
+    "sourceCollections": [
+      "arxiv-primary",
+      "official-project"
+    ],
+    "lastVerified": "2026-11-19"
   }
 ]
