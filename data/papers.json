@@ -3771,5 +3771,36 @@
       "official-project"
     ],
     "lastVerified": "2026-11-19"
+  },
+  {
+    "id": "arxiv-2611-14383",
+    "arxivId": "2611.14383",
+    "title": "An Energy-Based Perspective on Machine Learning",
+    "authors": [
+      "Bo Dai",
+      "Yilun Du"
+    ],
+    "year": 2026,
+    "published": "2026-11-10",
+    "venue": "arXiv",
+    "url": "https://arxiv.org/abs/2611.14383",
+    "category": "surveys",
+    "tags": [
+      "energy-based models (EBMs) 能量模型",
+      "tutorial 教程",
+      "energy inference learning",
+      "score matching 分数匹配",
+      "diffusion and flow 扩散与流",
+      "partition function 配分函数",
+      "compositional generation 可组合生成",
+      "inference-time computation 推理时计算"
+    ],
+    "tier": "recommended",
+    "essentialOrder": null,
+    "whyReadZh": "以能量函数、推断过程和学习方法为共同框架，梳理最大似然、NCE、伪似然、score matching 与对抗训练，并连接扩散、flow、自回归模型、表征学习、强化学习和推理时计算。适合在具体生成方法之后阅读，理解配分函数、采样与能量组合如何影响模型设计，为能量引导和可组合生成建立统一背景。",
+    "sourceCollections": [
+      "arxiv-primary"
+    ],
+    "lastVerified": "2026-11-21"
   }
 ]
