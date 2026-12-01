@@ -19,6 +19,8 @@
 
 学习资源与论文库分开维护，并按 `Book`、`Blog`、`Course`、`Tutorial` 和 `Code & Lab` 五类组织。推荐路线分为快速入门、系统学习与理论进阶；书籍包括 *The Principles of Diffusion Models* 与 *Generative AI and Stochastic Thermodynamics: A Tale of Free Energies*，Flow Map 进阶材料包括 Sander Dieleman 的 *Learning the integral of a diffusion model*。
 
+Nando de Freitas 的 [A tutorial on how to learn to transform noise to anything](https://love4all.ai/blog/a-tutorial-on-how-to-learn-to-transform-noise-to-anything/) 收录于教程区，连接扩散与 Flow Matching 的基础推导、连续与离散文本生成，并提供配套 notebook。
+
 ## 本地运行
 
 需要 Node.js 22.13 或更高版本。

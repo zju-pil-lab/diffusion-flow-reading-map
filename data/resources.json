@@ -84,6 +84,20 @@
     "lastVerified": "2026-09-12"
   },
   {
+    "id": "nando-noise-to-anything-tutorial",
+    "type": "tutorial",
+    "title": "A tutorial on how to learn to transform noise to anything",
+    "creators": ["Nando de Freitas"],
+    "source": "Nando de Freitas · Tutorial",
+    "year": 2026,
+    "url": "https://love4all.ai/blog/a-tutorial-on-how-to-learn-to-transform-noise-to-anything/",
+    "level": "系统学习",
+    "descriptionZh": "从 score matching 与去噪训练出发，推导扩散采样和基于条件期望的 Flow Matching，再延伸到单纯形、token embedding 上的连续文本生成，以及均匀与掩码离散扩散。配套 notebook 和小规模文本实验，适合把统一推导与实现对照学习。",
+    "tags": ["Score Matching", "Flow Matching", "Continuous Text Diffusion", "Discrete Diffusion", "Notebook"],
+    "featured": false,
+    "lastVerified": "2026-12-01"
+  },
+  {
     "id": "mit-ocw-score-models",
     "type": "tutorial",
     "title": "Diffusion and Score-Based Generative Models",
